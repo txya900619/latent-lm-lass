@@ -17,7 +17,7 @@ dependencies = [
     "rootutils>=1.0.7",
     "torch>=2.7.0",
     "torchmetrics>=1.7.1",
-    "torchvision>=0.22.0",
+    "torchvision>=0.26.0",
 ]
 
 [tool.pytest.ini_options]
